@@ -1,0 +1,5 @@
+{
+  "_note": "Placeholder only. Generate a real API response by running: python3 API/github_api.py YOUR_GITHUB_USERNAME --save API/github-user-response.json",
+  "login": "REPLACE_WITH_YOUR_GITHUB_USERNAME",
+  "html_url": "https://github.com/REPLACE_WITH_YOUR_GITHUB_USERNAME"
+}
